@@ -178,7 +178,7 @@ We propose CLIO for text-based person Re-ID under noisy correspondence, using CR
 
 # 💬 学术服务
 
-- Conference Reviewer：ICASSP
+- Conference Reviewer：ICASSP, ICIC
 
 # 💼 项目经历
 <span class='anchor' id='experience'></span>
