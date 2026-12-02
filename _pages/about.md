@@ -95,7 +95,7 @@ We propose GSCA for text-based person retrieval under noisy correspondence, join
 
 We propose HiSA for fine-grained text-based person Re-ID, using MHAP to build hierarchical attribute semantics and HSCL to align multi-scale attribute–image–text correlations, mitigating semantic drift from coarse or VLM-generated text. It achieves SOTA Rank-1 gains of 1.09%, 1.77%, and 2.07% on CUHK-PEDES, ICFG-PEDES, and RSTPReid (CCF-B, Poster).
 
-[**Paper**]() [**Code**]()
+[**Paper**](https://ieeexplore.ieee.org/document/11791748) [**Code**]()
 
 </div>
 </div>
