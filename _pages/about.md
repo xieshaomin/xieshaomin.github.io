@@ -182,7 +182,7 @@ We propose CLIO for text-based person Re-ID under noisy correspondence, using CR
 
 # 💬 学术服务
 
-- Conference Reviewer：ICASSP, ICIC
+- Conference Reviewer：ICASSP 2027, ICME 2027, ICIC 2025
 
 # 💼 项目经历
 <span class='anchor' id='experience'></span>
