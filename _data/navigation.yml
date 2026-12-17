@@ -15,5 +15,8 @@ main:
   - title: "荣誉奖项"
     url: "/#awards"
 
+  - title: "科研项目"
+    url: "/#grants"
+
   - title: "项目经历"
     url: "/#experience"

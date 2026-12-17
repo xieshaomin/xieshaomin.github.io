@@ -184,6 +184,16 @@ We propose CLIO for text-based person Re-ID under noisy correspondence, using CR
 
 - Conference Reviewer：ICASSP 2027, ICME 2027, ICIC 2025
 
+# 🧪 科研项目
+<span class='anchor' id='grants'></span>
+
+- 2026年湖南省研究生科研创新项目，No. CX20261587  
+  面向细粒度噪声对应的文本行人检索鲁棒研究，主持
+- 2024年湖南省研究生科研创新项目，No. LXBZZ2024316  
+  基于多任务学习的医学命名实体识别模型研究，参与
+- 2024年湖南省教育厅科学研究重点项目，No. 24A0401  
+  生物医学文献解析与智能注释关键技术研究及应用，参与
+
 # 💼 项目经历
 <span class='anchor' id='experience'></span>
 
