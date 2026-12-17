@@ -37,6 +37,7 @@ redirect_from:
 
 <div style="max-height: 310px; overflow-y: auto;border-radius: 5px; background-color: #f9f9f9; scrollbar-width: none; -ms-overflow-style: none;">
 <ul>
+<li><em>2026.12</em>，获批2026年湖南省研究生科研创新项目（主持）。🎉</li>
 <li><em>2026.11</em>，获湖南工业大学厚德奖学金。🎉</li>
 <li><em>2026.11</em>，获湖南工业大学优秀研究生。🎉</li>
 <li><em>2026.10</em>，获湖南工业大学一等奖学金。🎉</li>
