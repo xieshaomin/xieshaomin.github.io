@@ -16,24 +16,35 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+<div class="lang-zh" markdown="1">
+
 **谢少敏**，男，汉族，湖南衡阳人，1999年08月生。2023年在湖南城市学院获得工学学士学位；2024年进入湖南工业大学攻读电子信息（计算机技术）专业硕士学位。研究方向为多模态表征学习和鲁棒机器学习。学术成果方面:（1）在AAAI-26 (CCF-A, Oral) 发表学术论文1篇; 在ICME-26 (CCF-B, Poster) 发表学术论文1篇; 在ICASSP-26 (CCF-B, Poster) 发表学术论文1篇; 在QRS-26 (CCF-C, Regular) 发表学术论文1篇； 在ICIC-25 (CCF-C, Oral) 发表学术论文1篇；（2）主持2026年湖南省研究生科研创新项目1项，参与2024年湖南省研究生科研创新项目、湖南省教育厅科学研究重点项目各1项；工程实践方面：围绕医学命名实体识别，参与开发了MedSeeker生物医学文献分析平台。荣誉奖项：在湖南省研究生创新设计大赛、计算机创新大赛和人工智能创新大赛等多项省级竞赛获奖，荣获湖南工业大学国家奖学金、湖南工业大学亚辉龙奖学金、湖南工业大学一等奖学金和研究生品学兼优二等奖学金。在学术研究过程中，能够从数据、模型和现实场景中存在的关键挑战出发，主动思考和提出有价值的科学问题，并通过系统实验验证其有效性和可行性。同时熟练掌握使用ChatGPT、Gemini等大语言模型辅助科研论文撰写、绘图等。整体而言，已具备攻读博士学位所需的科研基础、自主研究能力与进一步开展高水平学术研究的发展潜力。
-
-<!-- 你好！我是 **谢少敏（Shaomin Xie）**。目前在湖南工业大学-计算机与人工智能学院攻读电子信息（计算机技术）专业硕士学位（2024.09–2027.06），导师为袁鑫攀教授。2019.09–2023.06 于湖南城市学院信息与电子工程学院获得网络工程工学学士学位。研究方向为多模态学习，尤其关注基于文本的行人检索与噪声对应学习。 -->
-
 
 # 🔍 主要研究领域
 
 **多模态表征学习** 👀
 
 **鲁棒机器学习** 🦾
-<!-- **医学人工智能** 🏥 -->
-<!-- - **多模态学习** 👀：基于文本的行人检索 & 跨模态表征学习 > 面向真实场景下图像与文本的细粒度对齐，提升跨模态检索性能； -->
-<!-- - **鲁棒机器学习** 🦾：噪声对应学习 > 针对多模态数据中弱相关或错误对应问题，探索更可靠的跨模态匹配方法； -->
-<!-- - **医学人工智能** 🏥：医学报告生成 & 生物医学文献分析 > 探索多模态方法在医学理解中的应用，并参与研发 MedSeeker 等系统。 -->
 
+</div>
+
+<div class="lang-en" markdown="1">
+
+**Shaomin Xie**, male, Han Chinese, from Hengyang, Hunan, born in August 1999. He received his B.Eng. degree from Hunan City University in 2023, and entered Hunan University of Technology in 2024 to pursue a master's degree in Electronic Information (Computer Technology). His research interests include multimodal representation learning and robust machine learning. Academic achievements: (1) one paper at AAAI-26 (CCF-A, Oral); one paper at ICME-26 (CCF-B, Poster); one paper at ICASSP-26 (CCF-B, Poster); one paper at QRS-26 (CCF-C, Regular); and one paper at ICIC-25 (CCF-C, Oral); (2) principal investigator of one 2026 Hunan Provincial Graduate Research Innovation Project, and a participant in one 2024 Hunan Provincial Graduate Research Innovation Project and one Key Scientific Research Project of the Hunan Provincial Department of Education. Engineering practice: participated in developing the MedSeeker biomedical literature analysis platform, with a focus on medical named entity recognition. Honors and awards: won prizes in multiple provincial competitions, including the Hunan Provincial Graduate Innovation Design Competition, Computer Innovation Competition, and Artificial Intelligence Innovation Competition; received the National Scholarship of Hunan University of Technology, the Yahulong Scholarship of Hunan University of Technology, the First-Class Scholarship of Hunan University of Technology, and the Second-Class Scholarship for Outstanding Graduate Students. In academic research, he identifies key challenges in data, models, and real-world scenarios, independently formulates valuable scientific questions, and verifies their effectiveness and feasibility through systematic experiments. He is also proficient in using large language models such as ChatGPT and Gemini to assist with academic writing and figure preparation. Overall, he has the research foundation, independent research ability, and development potential required for doctoral study and further high-level academic research.
+
+# 🔍 Research Interests
+
+**Multimodal Representation Learning** 👀
+
+**Robust Machine Learning** 🦾
+
+</div>
+
+<span class='anchor' id='news'></span>
+
+<div class="lang-zh" markdown="1">
 
 # 🔥 动态
-<span class='anchor' id='news'></span>
 
 <div style="max-height: 310px; overflow-y: auto;border-radius: 5px; background-color: #f9f9f9; scrollbar-width: none; -ms-overflow-style: none;">
 <ul>
@@ -56,10 +67,52 @@ redirect_from:
 </ul>
 </div>
 
-# 📝 论文发表
+</div>
+
+<div class="lang-en" markdown="1">
+
+# 🔥 News
+
+<div style="max-height: 310px; overflow-y: auto;border-radius: 5px; background-color: #f9f9f9; scrollbar-width: none; -ms-overflow-style: none;">
+<ul>
+<li><em>2026.12</em>, approved for the 2026 Hunan Provincial Graduate Research Innovation Project (Principal Investigator). 🎉</li>
+<li><em>2026.11</em>, received the Houde Scholarship of Hunan University of Technology. 🎉</li>
+<li><em>2026.11</em>, named Outstanding Graduate Student of Hunan University of Technology. 🎉</li>
+<li><em>2026.10</em>, received the First-Class Scholarship of Hunan University of Technology. 🎉</li>
+<li><em>2026.10</em>, received the <strong>National Scholarship of Hunan University of Technology</strong>. 🎉</li>
+<li><em>2026.06</em>, one paper, R²PL, was accepted by QRS 2026 (First Corresponding Author). 📄</li>
+<li><em>2026.06</em>, received the Yahulong Scholarship of Hunan University of Technology. 🎉</li>
+<li><em>2026.03</em>, one paper was accepted by ICME 2026 (CCF-B). 📄</li>
+<li><em>2026.01</em>, one paper was accepted by ICASSP 2026 (CCF-B). 📄</li>
+<li><em>2025.12</em>, won the Third Prize in the 4th Hunan Provincial Graduate Innovation Design Competition. 🎉</li>
+<li><em>2025.11</em>, one paper was accepted by AAAI 2026 as <strong>Oral</strong> (CCF-A, accept rate 4.6%). 📄</li>
+<li><em>2025.11</em>, won the Third Prize in the 4th Hunan Provincial Graduate Computer Innovation Competition. 🎉</li>
+<li><em>2025.10</em>, received the First-Class Scholarship of Hunan University of Technology. 🎉</li>
+<li><em>2025.04</em>, received the Second-Class Scholarship for Outstanding Graduate Students. 🎉</li>
+<li><em>2024.11</em>, won the Third Prize in the 5th Hunan Provincial Graduate Artificial Intelligence Innovation Competition. 🎉</li>
+<li><em>2025.04</em>, one paper was accepted by ICIC 2025 as <strong>Oral</strong> (CCF-C). 📄</li>
+</ul>
+</div>
+
+</div>
+
 <span class='anchor' id='publications'></span>
 
+<div class="lang-zh" markdown="1">
+
+# 📝 论文发表
+
 完整列表请见 <a href="https://scholar.google.com/citations?user=fIVa9DYAAAAJ&hl=zh-CN">Google Scholar</a>。说明：† 表示共同一作，* 表示通讯作者。
+
+</div>
+
+<div class="lang-en" markdown="1">
+
+# 📝 Publications
+
+For the full list, please see <a href="https://scholar.google.com/citations?user=fIVa9DYAAAAJ&hl=en">Google Scholar</a>. Note: † indicates equal contribution, and * indicates the corresponding author.
+
+</div>
 
 <div class='paper-box'>
 <div class='paper-box-image'>
@@ -161,14 +214,31 @@ We propose CLIO for text-based person Re-ID under noisy correspondence, using CR
 </div>
 </div>
 
-# 📖 教育经历
 <span class='anchor' id='educations'></span>
+
+<div class="lang-zh" markdown="1">
+
+# 📖 教育经历
 
 - *2024.09 - 2027.06*，硕士，电子信息（计算机技术），湖南工业大学计算机与人工智能学院，导师：袁鑫攀教授，GPA：3.49/4.00。
 - *2019.09 - 2023.06*，本科，网络工程，湖南城市学院信息与电子工程学院，GPA：3.40/5.00。
 
-# 🎖 荣誉奖项
+</div>
+
+<div class="lang-en" markdown="1">
+
+# 📖 Education
+
+- *2024.09 - 2027.06*, Master's, Electronic Information (Computer Technology), School of Computer Science and Artificial Intelligence, Hunan University of Technology. Advisor: Prof. Xinpan Yuan. GPA: 3.49/4.00.
+- *2019.09 - 2023.06*, Bachelor's, Network Engineering, School of Information and Electronic Engineering, Hunan City University. GPA: 3.40/5.00.
+
+</div>
+
 <span class='anchor' id='awards'></span>
+
+<div class="lang-zh" markdown="1">
+
+# 🎖 荣誉奖项
 
 - *2026-11*，湖南工业大学厚德奖学金。
 - *2026-11*，湖南工业大学优秀研究生。
@@ -185,8 +255,34 @@ We propose CLIO for text-based person Re-ID under noisy correspondence, using CR
 
 - Conference Reviewer：ICASSP 2027, ICME 2027, ICIC 2025
 
-# 🧪 科研项目
+</div>
+
+<div class="lang-en" markdown="1">
+
+# 🎖 Honors and Awards
+
+- *2026-11*, Houde Scholarship, Hunan University of Technology.
+- *2026-11*, Outstanding Graduate Student, Hunan University of Technology.
+- *2026-10*, First-Class Scholarship, Hunan University of Technology.
+- *2026-10*, National Scholarship, Hunan University of Technology.
+- *2026-04*, Yahulong Scholarship, Hunan University of Technology.
+- *2025.12*, Third Prize, the 4th Hunan Provincial Graduate Innovation Design Competition.
+- *2025.11*, Third Prize, the 4th Hunan Provincial Graduate Computer Innovation Competition.
+- *2025.10*, First-Class Scholarship, Hunan University of Technology.
+- *2025.04*, Second-Class Scholarship for Outstanding Graduate Students, Hunan University of Technology.
+- *2024.11*, Third Prize, the 5th Hunan Provincial Graduate Artificial Intelligence Innovation Competition.
+
+# 💬 Academic Services
+
+- Conference Reviewer: ICASSP 2027, ICME 2027, ICIC 2025
+
+</div>
+
 <span class='anchor' id='grants'></span>
+
+<div class="lang-zh" markdown="1">
+
+# 🧪 科研项目
 
 - 2026年湖南省研究生科研创新项目，No. CX20261587  
   面向细粒度噪声对应的文本行人检索鲁棒研究，主持
@@ -195,7 +291,35 @@ We propose CLIO for text-based person Re-ID under noisy correspondence, using CR
 - 2024年湖南省教育厅科学研究重点项目，No. 24A0401  
   生物医学文献解析与智能注释关键技术研究及应用，参与
 
-# 💼 项目经历
+</div>
+
+<div class="lang-en" markdown="1">
+
+# 🧪 Research Projects
+
+- 2026 Hunan Provincial Graduate Research Innovation Project, No. CX20261587  
+  Robust Text-Based Person Retrieval under Fine-Grained Noisy Correspondence, Principal Investigator
+- 2024 Hunan Provincial Graduate Research Innovation Project, No. LXBZZ2024316  
+  Research on Medical Named Entity Recognition Models Based on Multi-Task Learning, Participant
+- 2024 Key Scientific Research Project of the Hunan Provincial Department of Education, No. 24A0401  
+  Research and Application of Key Technologies for Biomedical Literature Parsing and Intelligent Annotation, Participant
+
+</div>
+
 <span class='anchor' id='experience'></span>
 
+<div class="lang-zh" markdown="1">
+
+# 💼 项目经历
+
 - *2024.04 - 2025.06*，核心研发，[MedSeeker](http://medseeker.genemed.tech)是由湖南工业大学袁鑫攀教授研究团队与中南大学湘雅医院国家老年疾病临床医学研究中心李津臣教授（PI）团队合作研发，研发经费20万元。在医学研究领域，对海量文献的高效获取与精准处理有着极为迫切的需求，现有文献下载和处理方式繁琐，无法满足研究人员快速获取和分析文献内容的需求。为解决这一迫切需求，我们研发了MedSeeker。在本项目中，我主要承担了项目整体架构设计和核心功能研发，其主要核心模块包括：数据持续性获取、更新、存储和分析，论文版面解析，模型轻量化部署等。
+
+</div>
+
+<div class="lang-en" markdown="1">
+
+# 💼 Experience
+
+- *2024.04 - 2025.06*, Core Developer. [MedSeeker](http://medseeker.genemed.tech) was jointly developed by Prof. Xinpan Yuan's research team at Hunan University of Technology and Prof. Jinchen Li (PI) at the National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, with a research fund of 200,000 RMB. In medical research, there is an urgent need for efficient acquisition and accurate processing of massive literature. Existing download and processing workflows are cumbersome and cannot meet researchers' needs for quickly obtaining and analyzing literature content. To address this need, we developed MedSeeker. In this project, I was mainly responsible for overall architecture design and core function development. The main modules include continuous data acquisition, updating, storage, and analysis, paper layout parsing, and lightweight model deployment.
+
+</div>

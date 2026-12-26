@@ -8,6 +8,7 @@ Personal academic homepage built with [AcadHomepage](https://github.com/RayeRen/
 - Main page (About / News / Publications / ...): `_pages/about.md`
 - Navigation: `_data/navigation.yml`
 - Avatar: `images/profile.png`
+- Language switch: top-right `EN` / `中文` button; English copy lives in the `lang-en` blocks of `_pages/about.md`
 
 ## Local preview
 
